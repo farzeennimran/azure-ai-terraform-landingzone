@@ -1,4 +1,4 @@
-# Azure AI Landing Zone — Hub + Spoke (Terraform)
+# Azure AI Landing Zone: Hub + Spoke (Terraform)
 
 A single Terraform root that deploys **both** the hub and the spoke of the Azure
 AI landing zone in **UAE North**, with **VNet peering** between them. The hub
